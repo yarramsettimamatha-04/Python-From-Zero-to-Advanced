@@ -1,2 +1,16 @@
 #Program -1 basic program to print hello world
 print("Hello World") 
+
+
+#program-2 Concept: Variables 
+#Creating a variables:
+name = "Mamatha" #String 
+age = 19 #Integer
+cgpa = 9.23 #Float
+is_student = True #Boolean
+
+#Printing the variables:
+print("Name:", name)
+print("Age:", age)
+print("CGPA:", cgpa)
+print("Is Student:", is_student)
