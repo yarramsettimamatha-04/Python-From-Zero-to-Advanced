@@ -18,3 +18,7 @@ print("Is Student:", is_student)
 #program-3 input() without storing a value in a variable
 input("What's your name? ")
 print("Hello, " )
+
+#program-4 input() with storing a value in a variable
+name = input("What's your name? ")
+print("Hello, " + name)
