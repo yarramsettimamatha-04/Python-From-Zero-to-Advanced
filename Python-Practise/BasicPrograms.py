@@ -22,3 +22,11 @@ print("Hello, " )
 #program-4 input() with storing a value in a variable
 name = input("What's your name? ")
 print("Hello, " + name)
+
+#program-5 Accepting Multiple User inputs
+name = input("Enter your name: ")
+age = input("Enter your age: ")
+college = input("Enter your college name: ")
+print(" My Name:", name)
+print(" My Age:", age)
+print(" My College:", college)
