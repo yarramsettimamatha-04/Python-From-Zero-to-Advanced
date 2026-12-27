@@ -165,4 +165,3 @@ age = int(input("Enter your age: "))
 
 print("Your age after 5 years:", age + 5)
 print("Data Type:", type(age))
-19
