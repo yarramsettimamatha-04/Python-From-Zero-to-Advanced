@@ -1,4 +1,4 @@
-#Program -1 basic program to print hello world
+"""#Program -1 basic program to print hello world
 print("Hello World") 
 
 
@@ -74,4 +74,95 @@ is_student = True
 print(type(name))
 print(type(age))
 print(type(cgpa))
-print(type(is_student))
+print(type(is_student))"""
+
+# =====================================================
+# TYPE CONVERSION IN PYTHON
+# 1. Implicit Type Conversion
+# 2. Explicit Type Conversion
+# =====================================================
+
+
+# -----------------------------------------------------
+# 1. IMPLICIT TYPE CONVERSION
+# -----------------------------------------------------
+
+# Implicit Type Conversion:
+# Python automatically converts one data type into another
+# during certain operations.
+
+print("----- IMPLICIT TYPE CONVERSION -----")
+
+a = 10       # Integer
+b = 2.5      # Float
+
+result = a + b
+
+print("Integer Value:", a)
+print("Float Value:", b)
+print("Result:", result)
+print("Result Data Type:", type(result))
+
+
+# -----------------------------------------------------
+# 2. EXPLICIT TYPE CONVERSION
+# -----------------------------------------------------
+
+# Explicit Type Conversion:
+# We manually convert a value from one data type
+# into another using built-in functions.
+
+print("\n----- EXPLICIT TYPE CONVERSION -----")
+
+
+# String to Integer
+
+number = "25"
+
+converted_number = int(number)
+
+print("String to Integer:", converted_number)
+print("Data Type:", type(converted_number))
+
+
+# String to Float
+
+cgpa = "9.23"
+
+converted_cgpa = float(cgpa)
+
+print("String to Float:", converted_cgpa)
+print("Data Type:", type(converted_cgpa))
+
+
+# Integer to String
+
+marks = 95
+
+converted_marks = str(marks)
+
+print("Integer to String:", converted_marks)
+print("Data Type:", type(converted_marks))
+
+
+# Integer to Boolean
+
+value = 1
+
+converted_value = bool(value)
+
+print("Integer to Boolean:", converted_value)
+print("Data Type:", type(converted_value))
+
+
+# -----------------------------------------------------
+# 3. PRACTICAL EXAMPLE: USER INPUT
+# -----------------------------------------------------
+
+print("\n----- USER INPUT WITH TYPE CONVERSION -----")
+
+age = int(input("Enter your age: "))
+
+print("Your age after 5 years:", age + 5)
+print("Data Type:", type(age))
+19
