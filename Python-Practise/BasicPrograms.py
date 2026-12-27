@@ -14,3 +14,7 @@ print("Name:", name)
 print("Age:", age)
 print("CGPA:", cgpa)
 print("Is Student:", is_student)
+
+#program-3 input() without storing a value in a variable
+input("What's your name? ")
+print("Hello, " )
