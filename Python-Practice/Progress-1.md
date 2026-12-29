@@ -27,3 +27,26 @@ Python is popular for several reasons:
 5. Rich libraries: Python provides many built-in modules and external libraries.
 6. Versatile: It can be used in multiple technology domains.
 7. Rapid development: Developers can build applications with comparatively less code.
+# Feature	        Explanation
+1. Simple	            Easy-to-understand syntax.
+2. High-level	        Developers don't need to manage low-level hardware details for ordinary programming.
+3. Interpreted	        Python code is executed through the Python interpreter.
+4. Object-oriented 	    Supports classes and objects.
+5. Dynamically typed	Variable types are determined at runtime. Dynamically typed means we dont need to explicitly declare the data type of a variable
+6. Portable	            Python programs can run on different operating systems.
+7. Open-source	        Its source code is publicly available.
+8. Extensible	        Can work with components written in other languages.
+# Applications of Python
+Python is used in many fields.
+--------------------------------------------------------------------------------------------
+|Application	           |  Usage	                                 |   Popular Libraries|
+--------------------------------------------------------------------------------------------
+Data Science	       | Analysing and understanding datasets    |  Pandas, NumPy          |
+Machine Learning	   | Building predictive models	             |  Scikit-learn           |
+Artificial Intelligence| Developing intelligent applications	 | TensorFlow, PyTorch     |
+Web Development	       |  Creating websites and web applications |  	Django, Flask      |
+Data Visualization	   |  Representing data through charts       |	Matplotlib, Seaborn    |
+Automation	           |  Automating repetitive tasks	         |  Selenium, PyAutoGUI    |
+Game Development	   |  Developing simple games	             |   Pygame                |
+Scientific Computing   | Mathematical and scientific calculations|	SciPy                  |
+----------------------------------------------------------------------------------------------
