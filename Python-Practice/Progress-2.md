@@ -28,3 +28,18 @@ Python has several built-in data types.
 
 [def]: {8A74B036-F8E4-4500-942C-03A8F40F5BF0}.png
 
+# Mutable and Immutable Data Types
+Mutable: Objects whose contents can be changed after creation.
+
+Examples:
+- List
+- Dictionary
+- Set
+Immutable: Objects whose contents cannot be changed after creation.
+
+Examples:
+- Integer
+- Float
+- String
+- Tuple
+- Boolean
