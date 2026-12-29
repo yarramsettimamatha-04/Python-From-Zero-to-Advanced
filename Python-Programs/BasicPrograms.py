@@ -135,6 +135,9 @@ my_dict = {
 my_value = None
 
 
+
+#Python provides the built-in type() function to identify the data type of a value
+
 # ============================================================
 #                  DISPLAYING ALL DATA TYPES
 # ============================================================
@@ -237,8 +240,9 @@ converted_value = bool(value)
 
 print("Integer to Boolean:", converted_value)
 print("Data Type:", type(converted_value))
-
-
+#User Input Using input()
+#Python provides the input() function to receive information from users.
+#Important: The input() function returns the entered value as a string, even if the user enters a number.
 # -----------------------------------------------------
 # 3. PRACTICAL EXAMPLE: USER INPUT
 # -----------------------------------------------------
