@@ -76,6 +76,87 @@ print(type(age))
 print(type(cgpa))
 print(type(is_student)) 
 
+# ============================================================
+#              ALL BUILT-IN DATA TYPES IN PYTHON
+# ============================================================
+
+# 1. NUMERIC DATA TYPES
+
+# Integer
+a = 100
+
+# Float
+b = 25.5
+
+# Complex
+c = 10 + 5j
+
+
+# 2. BOOLEAN DATA TYPE
+
+is_student = True
+
+
+# 3. STRING DATA TYPE
+
+name = "Mamatha"
+
+
+# 4. SEQUENCE DATA TYPES
+
+# List (Ordered, Mutable, Allows Duplicates)
+my_list = [10, 20, 30, 20]
+
+# Tuple (Ordered, Immutable, Allows Duplicates)
+my_tuple = (10, 20, 30, 20)
+
+# Range
+my_range = range(1, 6)
+
+
+# 5. SET DATA TYPES
+
+# Set (Unordered, Mutable, No Duplicates)
+my_set = {10, 20, 30, 20}
+
+ 
+# 6. MAPPING DATA TYPE
+
+# Dictionary (Key-Value Pairs)
+my_dict = {
+    "name": "Mamatha",
+    "age": 19,
+    "course": "Python"
+}
+
+
+# 7. NONE DATA TYPE
+
+my_value = None
+
+
+# ============================================================
+#                  DISPLAYING ALL DATA TYPES
+# ============================================================
+
+print("INTEGER:", a, type(a))
+print("FLOAT:", b, type(b))
+print("COMPLEX:", c, type(c))
+
+print("BOOLEAN:", is_student, type(is_student))
+
+print("STRING:", name, type(name))
+
+print("LIST:", my_list, type(my_list))
+print("TUPLE:", my_tuple, type(my_tuple))
+print("RANGE:", my_range, type(my_range))
+
+print("SET:", my_set, type(my_set))
+
+print("DICTIONARY:", my_dict, type(my_dict))
+
+print("NONE:", my_value, type(my_value))
+
 
  
 
