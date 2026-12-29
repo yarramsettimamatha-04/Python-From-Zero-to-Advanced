@@ -1,4 +1,4 @@
-"""#Program -1 basic program to print hello world
+#Program -1 basic program to print hello world
 print("Hello World") 
 
 
@@ -74,7 +74,10 @@ is_student = True
 print(type(name))
 print(type(age))
 print(type(cgpa))
-print(type(is_student))"""
+print(type(is_student)) 
+
+
+ 
 
 # =====================================================
 # TYPE CONVERSION IN PYTHON

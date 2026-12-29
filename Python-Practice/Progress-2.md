@@ -27,3 +27,4 @@ Python has several built-in data types.
   ![alt text][def]
 
 [def]: {8A74B036-F8E4-4500-942C-03A8F40F5BF0}.png
+
